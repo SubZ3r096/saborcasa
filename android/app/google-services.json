@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "1034181961537",
+    "project_id": "saborcasa-app",
+    "storage_bucket": "saborcasa-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1034181961537:android:a6519b7567453915a9a3c0",
+        "android_client_info": {
+          "package_name": "com.example.saborcasa"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1034181961537-kcim96461sb9795oipn13bf1glhkn5no.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.saborcasa",
+            "certificate_hash": "e4371bb836953402ea7cfffa7f7bf21aff724333"
+          }
+        },
+        {
+          "client_id": "1034181961537-t54meir0tfhads1pp7ttln212go549ii.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCjwwgNr6Ld9FaU0bbNWTsSG81ZZo5Q0cc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1034181961537-t54meir0tfhads1pp7ttln212go549ii.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1034181961537-i3qoaonkfcbmcatk68s504k8b4ugq37d.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.saborcasa"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
