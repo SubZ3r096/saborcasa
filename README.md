@@ -1,17 +1,28 @@
 # saborcasa
 
-A new Flutter project.
+La aplicación saborcasa es una aplicación de delivery de comida a domicilio, 
+que permite a los usuarios realizar pedidos de comida desde la comodidad de su hogar. 
+La aplicación cuenta con un sistema de registro y autenticación de usuarios, un catálogo de productos, 
+un carrito de compras y un sistema de pago seguro.
 
-## Getting Started
+## Funcionalidades 
 
-This project is a starting point for a Flutter application.
+- Registro y autenticación de usuarios
+- Catálogo de productos
+- Carrito de compras
+- Sistema de pago seguro
+- Seguimiento de pedidos en tiempo real
+- Reservación para comidas en restaurantes
 
-A few resources to get you started if this is your first Flutter project:
+## Tecnologías utilizadas
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Flutter
+- Dart
+- Firebase
+- BLoC Architecture (gestión de estado)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Arquitectura
+
+- La aplicación está construida utilizando el BLoC architecture (Business Logic Component), 
+que permite separar la logica de negocio de la interfaz de usuario,
+lo que facilita el mantenimiento y la escalabilidad de la aplicación.
