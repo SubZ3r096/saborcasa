@@ -1,18 +1,21 @@
-# saborcasa
+# SaborCasa
 
-La aplicación saborcasa es una aplicación de delivery de comida a domicilio, 
-que permite a los usuarios realizar pedidos de comida desde la comodidad de su hogar. 
-La aplicación cuenta con un sistema de registro y autenticación de usuarios, un catálogo de productos, 
-un carrito de compras y un sistema de pago seguro.
+SaborCasa es una aplicación de comida a domicilio y reservaciones en restaurante. Permite a los usuarios 
+realizar pedir sus platillos favoritos sin salir de casa o reservar una mesa para comer en el restaurante. Está 
+pensada principalmente para dispositivos móviles, pero también puede ser utilizada en tabletas y computadoras de escritorio. 
+
 
 ## Funcionalidades 
 
 - Registro y autenticación de usuarios
+- Perfil del usuario
 - Catálogo de productos
+- Historial de pedidos y reservaciones
+- Lista de platillos favoritos
 - Carrito de compras
-- Sistema de pago seguro
-- Seguimiento de pedidos en tiempo real
-- Reservación para comidas en restaurantes
+- Reservación de mesas en el restaurante
+- Pedidos a domicilio con gestión de direcciones de entrega 
+- Selección de métodos de pago
 
 ## Tecnologías utilizadas
 
@@ -24,5 +27,5 @@ un carrito de compras y un sistema de pago seguro.
 ## Arquitectura
 
 - La aplicación está construida utilizando el BLoC architecture (Business Logic Component), 
-que permite separar la logica de negocio de la interfaz de usuario,
+que permite separar la lógica de negocio de la interfaz de usuario,
 lo que facilita el mantenimiento y la escalabilidad de la aplicación.
