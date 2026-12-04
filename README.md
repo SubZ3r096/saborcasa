@@ -34,9 +34,9 @@ lo que facilita el mantenimiento y la escalabilidad de la aplicación.
 
 | | | |
 |---|---|---|
-| <img src="imagenes/saborcasa1.png" width="200"> | <img src="imagenes/saborcasa2.png" width="200"> | <img src="imagenes/saborcasa3.png" width="200"> |
-| <img src="imagenes/saborcasa4.png" width="200"> | <img src="imagenes/saborcasa5.png" width="200"> | <img src="imagenes/saborcasa6.png" width="200"> |
-| <img src="imagenes/saborcasa7.png" width="200"> | <img src="imagenes/saborcasa8.png" width="200"> | <img src="imagenes/saborcasa9.png" width="200"> |
-| <img src="imagenes/saborcasa10.png" width="200"> | <img src="imagenes/saborcasa11.png" width="200"> | <img src="imagenes/saborcasa12.png" width="200"> |
-| <img src="imagenes/saborcasa13.png" width="200"> | <img src="imagenes/saborcasa14.png" width="200"> | <img src="imagenes/saborcasa15.png" width="200"> |
-| <img src="imagenes/saborcasa16.png" width="200"> | 
+| <img src="screenshots/saborcasa1.png" width="200"> | <img src="screenshots/saborcasa2.png" width="200"> | <img src="screenshots/saborcasa3.png" width="200"> |
+| <img src="screenshots/saborcasa4.png" width="200"> | <img src="screenshots/saborcasa5.png" width="200"> | <img src="screenshots/saborcasa6.png" width="200"> |
+| <img src="screenshots/saborcasa7.png" width="200"> | <img src="screenshots/saborcasa8.png" width="200"> | <img src="screenshots/saborcasa9.png" width="200"> |
+| <img src="screenshots/saborcasa10.png" width="200"> | <img src="screenshots/saborcasa11.png" width="200"> | <img src="screenshots/saborcasa12.png" width="200"> |
+| <img src="screenshots/saborcasa13.png" width="200"> | <img src="screenshots/saborcasa14.png" width="200"> | <img src="screenshots/saborcasa15.png" width="200"> |
+| <img src="screenshots/saborcasa16.png" width="200"> | | |
